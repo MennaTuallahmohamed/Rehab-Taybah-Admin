@@ -1,0 +1,14 @@
+﻿node_modules/
+.next/
+.env
+.env.*
+*.pem
+*.key
+*firebase-adminsdk*.json
+*service-account*.json
+*credentials*.json
+*private-key*.json
+Backup*/
+.vercel/
+.taybah-demo/
+*.log

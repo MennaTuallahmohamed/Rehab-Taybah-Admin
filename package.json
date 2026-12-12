@@ -1,0 +1,20 @@
+{
+  "name": "rehab-taybah",
+  "private": true,
+  "workspaces": [
+    "packages/*",
+    "website",
+    "admin-dashboard"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w website",
+    "dev:admin": "npm run dev -w admin-dashboard",
+    "build": "npm run build -w website && npm run build -w admin-dashboard",
+    "lint": "npm run lint -w website && npm run lint -w admin-dashboard",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test -w @taybah/shared"
+  },
+  "dependencies": {
+    "firebase-admin": "^14.6.0"
+  }
+}
